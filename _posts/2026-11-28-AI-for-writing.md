@@ -63,7 +63,7 @@ Lowering the threshold means more texts are classified as AI. That catches more 
 
 The **ROC curve** lays out all these possible trade-offs, plotting the true positive rate against the false positive rate as the threshold changes. The **AUROC**—the area under that curve—summarizes the detector's performance across all thresholds, rather than at just one particular setting.
 
-[![ROC curve](https://upload.wikimedia.org/wikipedia/commons/6/6a/Roc_curve.svg)](https://commons.wikimedia.org/wiki/File:Roc_curve.svg)
+![ROC Curve.]({{base}}/images/2026-11-28/2026-11-28-image0.png){:class="img-responsive"}
 
 There is a more intuitive way to understand AUROC [9]. Imagine a tournament in which every AI text competes against every human text. The detector wins a duel whenever it gives the AI text a higher score than the human text. The AUROC is the proportion of duels it wins.
 
