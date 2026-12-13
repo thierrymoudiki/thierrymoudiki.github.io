@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Survival stacking (turns right-censored data into a binary classification problem) with `caretS3` classifiers vs Cox"
+title: "Survival stacking (turns right-censored data into a binary classification problem) with caretS3 classifiers vs Cox"
 description: "Survival stacking (Craig, Zhong & Tibshirani, 2021) turns right-censored data into a binary classification problem. This notebook loops over untuned `caretS3` classifiers on five datasets from `survival`, and compares their test-set C-index with Cox PH on the same splits."
 date: 2026-12-13-survival-stacking-caretS3
 categories: [R, Python]
