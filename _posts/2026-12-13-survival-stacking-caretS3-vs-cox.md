@@ -10,10 +10,10 @@ comments: true
 **Survival stacking** (Craig, Zhong & Tibshirani, 2021, [arXiv:2107.13480](https://arxiv.org/abs/2107.13480))
 turns right-censored data into a binary classification problem:
 
-1. For each event time $t_j$, the risk set holds every subject still under observation.
-2. Each subject in the risk set gives one row: covariates, time features, and label 1 if its event is at $t_j$.
-3. Any probabilistic classifier fitted to the stacked rows gives a discrete hazard $\hat h(t_j\mid x)$, and
-   $\hat S(t\mid x)=\prod_{t_j\le t}(1-\hat h(t_j\mid x))$.
+1. For each event time $$t_j$$, the risk set holds every subject still under observation.
+2. Each subject in the risk set gives one row: covariates, time features, and label 1 if its event is at $$t_j$$.
+3. Any probabilistic classifier fitted to the stacked rows gives a discrete hazard $$\hat h(t_j\mid x)$$, and
+   $$\hat S(t\mid x)=\prod_{t_j\le t}(1-\hat h(t_j\mid x))$$.
 
 This notebook loops over **untuned** [`caretS3`](https://github.com/thierrymoudiki/caretS3) classifiers on
 five datasets from `survival`, and compares their **test-set C-index** with Cox PH on the same splits.
