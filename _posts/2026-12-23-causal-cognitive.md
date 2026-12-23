@@ -22,7 +22,7 @@ The "pumping Tom" below is an interesting case study.
     
 ![image-title-here]({{base}}/images/2026-12-23/2026-12-23-looney-tunes-pumping.gif){:class="img-responsive"}
 
-So far, [Causal Inference in Statistics: A Primer](https://www.wiley.com/en-fr/shop/general-introductory-statistics/causal-inference-in-statistics-a-primer-p-9781119186861) from Judea Pearl, Madelyn Glymour, Nicholas P. Jewell seems to be a good starting point for me. Concise, with just the right amount of math, and a lot of intuition. 
+So far, [Causal Inference in Statistics: A Primer](https://www.wiley.com/en-fr/shop/general-introductory-statistics/causal-inference-in-statistics-a-primer-p-9781119186861) by Judea Pearl, Madelyn Glymour, Nicholas P. Jewell seems to be a good starting point for me. Concise, with just the right amount of math, and a lot of intuition. 
 In the spirit of [Forecasting: Principles and Practice](https://otexts.com/fpp2/), that I bought. 
 
 Any other recommendation in the same vein? 
