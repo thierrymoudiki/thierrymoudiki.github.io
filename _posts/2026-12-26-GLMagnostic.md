@@ -17,7 +17,7 @@ $$
 
 But **What if we replaced this linear predictor with the predictions of an arbitrary model: a random forest, a support vector machine, a neural network, or any other learning algorithm for Poisson, binomial, multinomial, Gaussian, or Cox responses?**
 
-The [R](https://github.com/Techtonique/unifiedml) (in class `GLMAgnostic`) and python package [`glmagnostic`](https://github.com/Techtonique/glmagnostic) implements this idea, and the following code snippet shows how to benchmark it on built-in scikit-learn datasets.
+The [R](https://github.com/Techtonique/unifiedml) (in class `GLMAgnostic`) and python package [`glmagnostic`](https://github.com/Techtonique/glmagnostic) implement this idea, and the following code snippet shows how to benchmark it on built-in scikit-learn datasets.
 
 
 ```python
