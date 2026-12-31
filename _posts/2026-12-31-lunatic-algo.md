@@ -55,10 +55,4 @@ Between outright prohibition and a complete lack of oversight, there must surely
 
 How much longer are we going to accept playing a game when we know neither its rules, nor when they change, nor, more precisely, who gets to decide them?
 
-<a href="https://cdn2.penguin.com.au/covers/original/9780141985411.jpg">
-  <img
-    src="https://cdn2.penguin.com.au/covers/original/9780141985411.jpg"
-    alt="Book cover"
-    style="max-width: 220px; height: auto;"
-  >
-</a>
+![image-title-here]({{base}}/images/2026-12-31/2026-12-31-algorithmic-weapons.png){:class="img-responsive"}
