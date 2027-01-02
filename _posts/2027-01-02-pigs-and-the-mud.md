@@ -30,9 +30,9 @@ Their behavior is absurd, as long as you don't loose your mind. As long as you d
 
 With that being said, here's the dent I put into the universe today (but as usual, use your discernment), Cormega's Valuable lessons: 
 
-https://www.youtube.com/watch?v=vNHtoKA6-vw
+[https://www.youtube.com/watch?v=vNHtoKA6-vw](https://www.youtube.com/watch?v=vNHtoKA6-vw)
 
-https://genius.com/Cormega-valuable-lessons-lyrics
+[https://genius.com/Cormega-valuable-lessons-lyrics](https://genius.com/Cormega-valuable-lessons-lyrics)
 
 "[Intro: sample]
 
